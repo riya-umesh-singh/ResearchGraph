@@ -52,7 +52,7 @@ export interface ApiEvent {
   proposed_action: string | null;
 }
 
-const BASE_URL = 'http://localhost:8000';
+const BASE_URL = 'https://researchgraph-0hyq.onrender.com';
 
 async function failureMessage(res: Response): Promise<string> {
   try {
